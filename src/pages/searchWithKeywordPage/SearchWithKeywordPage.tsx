@@ -134,7 +134,7 @@ console.log(playlists);
                     <OtherCard
                       image={item.images?.[0].url}
                       name={item.name}
-                      info={item.release_date ? `${moment(item.release_date).format('yyyy-mm')} • ${moment(item.duration_ms).format('mm')}분` : `${moment(item.duration_ms).format('mm')}분`}
+                      info={item.release_date ? `${moment(item.release_date).format('yyyy-MM')} • ${moment(item.duration_ms).format('mm')}분` : `${moment(item.duration_ms).format('mm')}분`}
                     />
                   </Grid>
                 ))}
